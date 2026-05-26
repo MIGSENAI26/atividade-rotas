@@ -1,0 +1,17 @@
+.link{
+    font-size: 23px;
+    color: white;
+    padding: 8px;
+    transition-duration: 0.5s;
+}
+
+.link:hover{
+    color: var(--vermelho);
+}
+
+.linkDestacado{
+    color: var(--vermelho);
+    font-weight: bold;
+    background-color: white;
+    transition-duration: 0.5s;
+}

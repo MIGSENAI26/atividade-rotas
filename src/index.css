@@ -1,0 +1,19 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root{
+  --fonte-principal: "Bebas Neue", sans-serif;
+  --fonte-secundaria: "Playfair Display", serif;
+  --verde-escuro: rgb(1, 60, 1);
+  --verde-claro: rgb(0, 165, 0);
+  --amarelo: yellow;
+  --vermelho: red;
+}
+
+a{
+  text-decoration: none;
+  color: white;
+}

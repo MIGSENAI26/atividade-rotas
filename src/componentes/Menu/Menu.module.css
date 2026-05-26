@@ -1,0 +1,32 @@
+nav{
+    background-color: black;
+    color: white;
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 115px;
+}
+
+.tituloContainer{
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.linkContainer{
+    display: flex;
+    align-items: center;
+    gap: 45px;
+    font-size: 28px;
+}
+
+h1{
+    font-family: var(--fonte-principal);
+    font-size: 70px;
+}
+
+.imagemJurassic{
+    width: 185px;
+}
+
