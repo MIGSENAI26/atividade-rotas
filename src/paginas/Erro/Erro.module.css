@@ -1,0 +1,24 @@
+.containerErro{
+    width: 50%;
+    height: 350px;
+    margin: auto;
+}
+
+.titulo{
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.erro{
+    width: 100px;
+}
+
+.mensagemErro{
+    margin-top: 50px;
+    color: gray;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}

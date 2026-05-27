@@ -1,0 +1,37 @@
+.container{
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 50px;
+    margin: 50px 0;
+}
+
+.dna{
+    width: 150px;
+    margin: 20px;
+    cursor: pointer;
+}
+
+.bemVindo{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-left: 50px;
+    margin-top: 15px;
+}
+
+.h3{
+    margin-top: 20px;
+}
+
+.strongA{
+    color: var(--vermelho);
+}
+
+.strongB{
+    color: blue;
+}
+
+.strongC{
+    color: var(--verde-claro);
+}

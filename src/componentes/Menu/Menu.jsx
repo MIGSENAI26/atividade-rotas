@@ -12,13 +12,13 @@ const Menu = () => {
                 </div>
 
                 <div className={styles.linkContainer}>
-                    <MenuLink to="/JurassicWorld">
+                    <MenuLink to="/">
                         Jurassic World
                     </MenuLink>
-                    <MenuLink to="/Paleontologia">
+                    <MenuLink to="/paleontologia">
                         Paleontologia
                     </MenuLink>
-                    <MenuLink to="/SenhorDNA">
+                    <MenuLink to="/senhordna">
                         Senhor DNA
                     </MenuLink>
                 </div>
